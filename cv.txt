@@ -1,0 +1,59 @@
+Pratha Chauhan
+Web Developer | BCA Student
+Greater Noida, India | prathachauhan21@gmail.com | 7534844925 
+
+ |  
+Professional Summary:-
+Dedicated and academically distinguished student with foundational skills in Front-End Web Development (HTML, CSS, JavaScript, React.js). Achieved exceptional academic performance with a 94.6% aggregate in 10th grade and 92.4% in 12th grade. Seeking to leverage strong problem-solving abilities and practical project experience in a challenging entry-level development role.
+
+
+Core Skills:-
+Languages: JAVA, JavaScript (ES6+), HTML5, CSS.
+Libraries & Frameworks: React.js, Bootstrap.
+Tools & Concepts: DOM Manipulation, RESTful APIs, State Management, Responsive Design.
+
+
+Key Projects:-
+
+Sundown Studio Website Clone 
+
+Engineered a high-fidelity, pixel-perfect clone focusing on aesthetic reproduction and semantic structure.
+
+Utilized Bootstrap to develop a fully responsive layout for optimal viewing across all devices.
+
+Implemented dynamic UI elements and smooth scrolling effects using JavaScript.
+
+
+Currency Converter (React.js) 
+
+Developed a functional single-page application utilizing React components to manage state.
+
+Integrated a third-party RESTful API to provide real-time exchange rates for over 50 global currencies.
+
+Implemented client-side input validation and error handling to ensure data integrity.
+
+
+Rock Paper Scissors Game 
+
+Created an interactive game using Vanilla JavaScript to showcase core programming logic and conditional statements.
+
+Managed game state and real-time interface updates through direct manipulation of the Document Object Model (DOM).
+
+Education:-
+Bachelor of Computer Applications (BCA) | Amity University, Greater Noida 
+
+Expected Graduation: April 2027 
+
+Senior Secondary (12th Grade) | St. Andrews School | 92.4% Aggregate 
+
+Matriculation (10th Grade) | St. Anthony's Junior College | 94.6% Aggregate 
+
+Certifications & Training:-
+
+Technology Job Simulation – Deloitte Australia.
+
+
+Database Management System (DBMS) – Certification Course.
+
+
+Python & Excel Using AI – Specialized Workshops.
